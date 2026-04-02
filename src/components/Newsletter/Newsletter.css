@@ -1,0 +1,130 @@
+/* ===== Newsletter Section ===== */
+.newsletter {
+  margin-top: 18px;
+  padding: 82px 0 38px;
+  position: relative;
+  overflow: hidden;
+  background: #cbe0ce;
+}
+
+.newsletter-inner {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+.newsletter-card {
+  background: transparent;
+  border-radius: 0;
+  padding: 0 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-heading {
+  font-size: clamp(3.2rem, 5.9vw, 5.1rem);
+  line-height: 0.98;
+  margin-bottom: 16px;
+  color: var(--color-black);
+  position: relative;
+  z-index: 2;
+}
+
+.newsletter-subtitle {
+  font-size: 0.82rem;
+  color: #313131;
+  margin-bottom: 22px;
+  position: relative;
+  z-index: 2;
+}
+
+.newsletter-btn {
+  display: inline-block;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: 11px 28px;
+  border-radius: 30px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  position: relative;
+  z-index: 2;
+  transition: all var(--transition-normal);
+}
+
+.newsletter-btn:hover {
+  background-color: var(--color-gray-800);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Purple decorative shape */
+.newsletter-deco {
+  position: absolute;
+  right: 78px;
+  top: 36px;
+  transform: none;
+  z-index: 1;
+}
+
+.newsletter-deco svg {
+  width: 86px;
+  height: 104px;
+}
+
+.newsletter-card::before {
+  content: '';
+  position: absolute;
+  left: 300px;
+  top: -10px;
+  width: 90px;
+  height: 40px;
+  border-top: 2px solid #f5969f;
+  border-radius: 60% 40% 40% 60%;
+  transform: rotate(-9deg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .newsletter-card {
+    padding: 0;
+  }
+
+  .newsletter-heading {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  .newsletter-deco {
+    right: 10px;
+    opacity: 0.7;
+  }
+
+  .newsletter-deco svg {
+    width: 70px;
+    height: 85px;
+  }
+}
+
+@media (max-width: 480px) {
+  .newsletter-heading {
+    font-size: 1.8rem;
+  }
+
+  .newsletter-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .newsletter-btn {
+    padding: 12px 28px;
+    font-size: 0.9rem;
+  }
+
+  .newsletter-deco {
+    display: none;
+  }
+
+  .newsletter-card::before {
+    display: none;
+  }
+}

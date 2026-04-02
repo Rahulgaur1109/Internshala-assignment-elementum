@@ -1,0 +1,140 @@
+/* ===== Progress Section ===== */
+.progress {
+  padding: 38px 0 110px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-inner {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--container-padding);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+
+/* Image side */
+.progress-image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-image {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-triangle {
+  position: absolute;
+  bottom: -14px;
+  left: 118px;
+  z-index: 1;
+}
+
+.progress-triangle svg {
+  width: 96px;
+  height: 96px;
+}
+
+/* Content side */
+.progress-content {
+  position: relative;
+  z-index: 2;
+}
+
+.progress-heading {
+  font-size: clamp(2.25rem, 4.2vw, 3.5rem);
+  line-height: 1.04;
+  margin-bottom: 20px;
+  color: var(--color-black);
+}
+
+.progress-text {
+  font-size: 0.86rem;
+  color: #585858;
+  line-height: 1.45;
+  margin-bottom: 22px;
+  max-width: 380px;
+}
+
+.progress-readmore {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-black);
+  cursor: pointer;
+  transition: gap var(--transition-normal);
+}
+
+.progress-readmore:hover {
+  gap: 18px;
+}
+
+.progress-readmore-line {
+  width: 84px;
+  height: 1px;
+  background-color: var(--color-black);
+  transition: width var(--transition-normal);
+}
+
+.progress-readmore:hover .progress-readmore-line {
+  width: 80px;
+}
+
+/* Wavy line decoration */
+.progress-wavy-line {
+  position: absolute;
+  left: 20%;
+  top: -28px;
+  width: 66%;
+  height: 290px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .progress-inner {
+    gap: 40px;
+  }
+
+  .progress-heading {
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  }
+
+  .progress-wavy-line {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .progress-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .progress-image {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .progress-heading {
+    font-size: 1.6rem;
+  }
+
+  .progress-text {
+    font-size: 0.875rem;
+  }
+}

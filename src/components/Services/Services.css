@@ -1,0 +1,147 @@
+/* ===== Services Section ===== */
+.services {
+  padding: 70px 0 92px;
+  position: relative;
+}
+
+.services-inner {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+.services-heading {
+  font-size: clamp(3rem, 5.7vw, 4.8rem);
+  line-height: 0.98;
+  margin-bottom: 52px;
+  color: var(--color-black);
+}
+
+.services-heading .highlight-green {
+  background: linear-gradient(120deg, #c8f0a8 0%, #b8e986 100%);
+}
+
+.services-underline {
+  background: linear-gradient(transparent 72%, #f7d77a 72%);
+}
+
+/* Service rows */
+.services-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 0;
+  border-top: 1px solid var(--color-gray-200);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+}
+
+.service-row:last-child {
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.service-row:hover {
+  padding-left: 12px;
+}
+
+.service-row-left {
+  flex: 0 0 240px;
+}
+
+.service-row-label {
+  font-size: 0.86rem;
+  color: #4d4d4d;
+  line-height: 1.25;
+}
+
+.service-row-center {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.service-row-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.1vw, 3rem);
+  color: var(--color-black);
+  letter-spacing: -0.03em;
+}
+
+.service-row-deco {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.service-row-deco img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-row-arrow {
+  flex-shrink: 0;
+  font-size: 1.9rem;
+  color: #595959;
+  transition: all var(--transition-normal);
+}
+
+.service-row:hover .service-row-arrow {
+  color: var(--color-black);
+  transform: translateX(4px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .services-heading {
+    font-size: clamp(2rem, 6vw, 3rem);
+    margin-bottom: 40px;
+  }
+
+  .service-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px 0;
+  }
+
+  .service-row:hover {
+    padding-left: 0;
+  }
+
+  .service-row-left {
+    flex: none;
+  }
+
+  .service-row-center {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .service-row-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-heading {
+    font-size: 1.8rem;
+  }
+
+  .service-row-title {
+    font-size: 1.1rem;
+  }
+
+  .service-row-left {
+    display: none;
+  }
+}
